@@ -16,7 +16,7 @@
 ## Movie
 * run `git checkout -b movies`
 * run `rails generate controller Movie`
-* run `bin/rails generate model Movie title:string runtime:integer rate:float image:string plot:text poster:string`
+* run `bin/rails generate model Movie title:string runtime:integer rate:float plot:text poster:string`
 * run `rake db:migrate`
 * set `routes.rb`
 * set action in `movie_controller.rb`
